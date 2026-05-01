@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <title>Services - Antonvale Medical Clinic</title>
+  </head>
+  <body>
+    
+  <!-- NAV BAR -->
+  <section class="main-menu sticky top-0 z-[1000] bg-white shadow-md">
+     <!-- TOP SOCIAL BAR -->
+    <div class="top-social-bar hidden lg:flex justify-end items-start w-full px-[73px] py-2 bg-red">
+      <div class="social-icons flex gap-4">
+        <a href="https://facebook.com" target="_blank"><img src="images/facebook-icon.svg" alt="Facebook" class="w-8 h-8 transform transition-all duration-500 hover:-scale-x-90"></a>
+        <a href="#"><img src="images/instagram-icon.svg" alt="Instagram" class="w-8 h-8 transform transition-all duration-500 hover:-scale-x-90"></a>
+
+      </div>
+    </div>
+    <nav class="navbar">
+    <div class="nav-section flex items-center justify-between w-full mx-auto px-8">
+       <!-- LOGO -->
+       <div class=" logo py-2">
+           <a href="/">
+               <img src="images/antovale-new-logo.png" alt="Logo" class="w-32 h-32">
+           </a>
+       </div>
+       <!-- HAMBURGER BUTTON VISIBLE ONLY ON MOBILE -->
+        <btn class="hamburger hamburger--arrowalt lg:hidden text-white" type="button" id="hamburger_toggle">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </btn>
+    
+     <!-- MENU ITEMS (HIDDEN ON MOBILE, VISIBLE ON DESKTOP) -->
+                <div class="hidden lg:flex items-center gap-10 ml-auto mr-10 font-montserrat-light text-yellow text-base">
+                  <ul class="flex items-center uppercase space-x-6">
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/">Home</a>
+                    </li>
+                    <li class="menu-items transition-colors duration-200">
+                      <a href="/services.html">Services</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/about.html">About</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/pharmacy.html">Pharmacy</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/contact.html">Contact</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/book-appointment" class="inline-block bg-red hover:bg-orange text-white font-semibold px-6 py-3 rounded-full shadow-md transition duration-300">Book Appointment
+                      </a>
+                    </li>
+                  
+                  </ul>
+                </div>
+               </div>
+                
+              <!-- MOBILE MENU (HIDDEN BY DEFAULT) -->
+              <div id="mobile_menu" class="w-full space-y-20 font-semibold font-montserrat-light text-lg z-10 text-black text-center py-6 pl-5 bg-white top-20 hidden">
+              <ul class="space-y-8">
+                  <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/">Home</a>
+                    </li>
+                    <li class="menu-items transition-colors duration-200">
+                      <a href="/services.html">Services</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/about.html">About</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/pharmacy.html">Pharmacy</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/contact.html">Contact</a>
+                    </li>
+                     <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/book-appointment" class="inline-block bg-red hover:bg-orange text-white font-semibold px-6 py-3 rounded-full shadow-md transition duration-300">Book Appointment
+                      </a>
+                    </li>
+          </ul>
+    </div>
+    </nav>
+    </section>
+
+<!-- Banner Image -->
+<section class="wordpress-banner-section">
+  <div class="wordpress-banner relative">
+    <picture>
+      <!-- Use the same image and adjust the height at different breakpoints -->
+     <img src="images/services-banner.jpg" class="w-full h-[380px] md:h-[550px] lg:h-[580px] object-cover" alt="Services Banner" loading="eager"/>
+    </picture>
+    <!-- Darker Overlay Background -->
+    <div class="absolute inset-0 bg-black opacity-50"></div> <!-- Darker overlay -->
+    <!-- Text Content -->
+   <div class="absolute inset-0 flex flex-col items-center justify-center text-blue-900 text-center px-4">
+  <h1 class="text-white text-3xl md:text-4xl font-bold leading-10 uppercase">
+    Quality Care for Every Patient
+  </h1>
+ <p class="text-white text-lg md:text-2xl mt-4 font-poppins-light">
+    We offer a full range of medical services to support your health and wellbeing.
+  </p>
+  <a href="#"><button class="pages-btn uppercase font-montserrat-regular mt-6">schedule a visit</button></a>
+</div>
+  </div>
+</section>
+
+<!-- PREMIUM SERVICES SECTION -->
+<section class="py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12 space-y-28">
+
+    <!-- SECTION INTRO -->
+    <div class="max-w-2xl">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4">
+        Our Core Medical Services
+      </h2>
+      <p class="text-gray-600 leading-relaxed">
+        Designed to deliver accurate diagnosis, effective treatment, and continuous patient care through a fully integrated medical environment.
+      </p>
+    </div>
+
+    <!-- SERVICE BLOCK -->
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+
+        <!-- Image -->
+        <div class="relative h-[420px]">
+          <img src="images/services-consulting-rooms.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 text-white">
+            <p class="text-sm uppercase tracking-wide opacity-80">Primary Care</p>
+            <h3 class="text-2xl font-semibold">Consultation Rooms</h3>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="p-10 flex flex-col justify-center">
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Our consultation services provide a structured and professional environment where patients receive accurate diagnosis and personalised medical attention from qualified practitioners.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-sm text-gray-700 mb-8">
+            <div>• General consultations</div>
+            <div>• Health assessments</div>
+            <div>• Diagnosis & treatment</div>
+            <div>• Follow-up care</div>
+          </div>
+
+          <a href="/book-appointment" 
+             class="inline-block bg-red hover:bg-orange text-white px-6 py-3 rounded-full font-semibold w-fit transition">
+            Book Consultation
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SERVICE BLOCK -->
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+
+        <!-- Content -->
+        <div class="p-10 flex flex-col justify-center order-2 lg:order-1">
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Our on-site pharmacy ensures patients have immediate access to prescribed medication and essential healthcare products for efficient and continuous care.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-sm text-gray-700 mb-8">
+            <div>• Prescription medication</div>
+            <div>• Over-the-counter drugs</div>
+            <div>• Patient guidance</div>
+            <div>• Convenient access</div>
+          </div>
+
+          <a href="/contact" 
+             class="inline-block bg-red hover:bg-orange text-white px-6 py-3 rounded-full font-semibold w-fit transition">
+            Enquire Now
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div class="relative h-[420px] order-1 lg:order-2">
+          <img src="images/services-pharmacy.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-l from-black/40 to-transparent"></div>
+          <div class="absolute bottom-6 right-6 text-white text-right">
+            <p class="text-sm uppercase tracking-wide opacity-80">Medication</p>
+            <h3 class="text-2xl font-semibold">Pharmacy</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SERVICE BLOCK -->
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+
+        <!-- Image -->
+        <div class="relative h-[420px]">
+          <img src="images/services-radiology.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 text-white">
+            <p class="text-sm uppercase tracking-wide opacity-80">Diagnostics</p>
+            <h3 class="text-2xl font-semibold">Radiology</h3>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="p-10 flex flex-col justify-center">
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Advanced imaging services support accurate and timely medical assessments, enabling clinicians to make informed treatment decisions.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-sm text-gray-700 mb-8">
+            <div>• X-ray imaging</div>
+            <div>• Diagnostic scans</div>
+            <div>• Fast results</div>
+            <div>• Accurate reporting</div>
+          </div>
+
+          <a href="/book-appointment" 
+             class="inline-block bg-red hover:bg-orange text-white px-6 py-3 rounded-full font-semibold w-fit transition">
+            Book Scan
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SERVICE BLOCK -->
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+
+        <!-- Content -->
+        <div class="p-10 flex flex-col justify-center order-2 lg:order-1">
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Our surgical theatre is designed to support a wide range of procedures in a controlled, sterile, and safe environment.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-sm text-gray-700 mb-8">
+            <div>• Minor procedures</div>
+            <div>• Surgical support</div>
+            <div>• Sterile environment</div>
+            <div>• Skilled professionals</div>
+          </div>
+
+          <a href="/contact" 
+             class="inline-block bg-red hover:bg-orange text-white px-6 py-3 rounded-full font-semibold w-fit transition">
+            Learn More
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div class="relative h-[420px] order-1 lg:order-2">
+          <img src="images/services-theatre.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-l from-black/40 to-transparent"></div>
+          <div class="absolute bottom-6 right-6 text-white text-right">
+            <p class="text-sm uppercase tracking-wide opacity-80">Surgical Care</p>
+            <h3 class="text-2xl font-semibold">Theatre</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SERVICE BLOCK -->
+    <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+      <div class="grid lg:grid-cols-2">
+
+        <!-- Image -->
+        <div class="relative h-[420px]">
+          <img src="images/services-wards.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-black/40 to-transparent"></div>
+          <div class="absolute bottom-6 left-6 text-white">
+            <p class="text-sm uppercase tracking-wide opacity-80">Patient Care</p>
+            <h3 class="text-2xl font-semibold">Wards</h3>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="p-10 flex flex-col justify-center">
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            Our inpatient wards provide a comfortable and supportive environment for recovery, with continuous monitoring and dedicated care.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 text-sm text-gray-700 mb-8">
+            <div>• 24/7 monitoring</div>
+            <div>• Comfortable spaces</div>
+            <div>• Recovery support</div>
+            <div>• Patient care team</div>
+          </div>
+
+          <a href="/contact" 
+             class="inline-block bg-red hover:bg-orange text-white px-6 py-3 rounded-full font-semibold w-fit transition">
+            Contact Us
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+ <section id="contact" class="py-24 contact-bg">
+  <div class="w-[95%] max-w-7xl mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-gray-900 uppercase">Contact Antonvale Medical Clinic</h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        Get in touch with our team for consultations, enquiries, or urgent medical assistance. We are here to help you.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+
+      <!-- Contact Info -->
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <h3 class="text-2xl font-semibold mb-6">Get In Touch</h3>
+
+        <div class="space-y-6 text-gray-600">
+
+          <div>
+            <p class="font-semibold text-gray-800">Phone</p>
+            <p>+27 000 000 000</p>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800">Email</p>
+            <p>info@plumbingcompany.co.za</p>
+          </div>
+
+        </div>
+
+        <!-- WhatsApp CTA -->
+        <a href="https://wa.me/27000000000"
+           class="mt-8 inline-block bg-green-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-600 transition">
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <!-- Dummy Form -->
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <h3 class="text-2xl font-semibold mb-6">Request a Call Back</h3>
+
+        <form class="space-y-5">
+
+          <input type="text" placeholder="Your Name"
+                 class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+          <input type="text" placeholder="Phone Number"
+                 class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+          <button type="button"
+                  class="w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700 transition">
+            Send Request
+          </button>
+
+        </form>
+
+        <p class="text-xs text-gray-400 mt-4 text-center">
+          *This form is for demo purposes — will be connected to backend/form plugin.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+   <!-- COPYRIGHT FOOTER -->
+<section class="bottom-footer bg-red text-white h-[50px] flex justify-center items-center">
+  <div class="bottom-text text-center font-montserrat-extra-light text-[16px]">
+  &copy; Antovale Medical Clinic | Website Designed By <a href="https://elntech.co.zw" target="_blank" class="hover:underline">ELNTECH</a> 
+  </div>
+</section>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"
+integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
+crossorigin="anonymous">
+</script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

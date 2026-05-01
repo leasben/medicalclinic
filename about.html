@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="/src/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
+    <title>About Us - Antonvale Medical Clinic</title>
+  </head>
+  <body>
+    
+  <!-- NAV BAR -->
+  <section class="main-menu sticky top-0 z-[1000] bg-white shadow-md">
+     <!-- TOP SOCIAL BAR -->
+    <div class="top-social-bar hidden lg:flex justify-end items-start w-full px-[73px] py-2 bg-red">
+      <div class="social-icons flex gap-4">
+        <a href="https://facebook.com" target="_blank"><img src="images/facebook-icon.svg" alt="Facebook" class="w-8 h-8 transform transition-all duration-500 hover:-scale-x-90"></a>
+        <a href="#"><img src="images/instagram-icon.svg" alt="Instagram" class="w-8 h-8 transform transition-all duration-500 hover:-scale-x-90"></a>
+
+      </div>
+    </div>
+    <nav class="navbar">
+    <div class="nav-section flex items-center justify-between w-full mx-auto px-8">
+       <!-- LOGO -->
+       <div class=" logo py-2">
+           <a href="/">
+               <img src="images/antovale-new-logo.png" alt="Logo" class="w-32 h-32">
+           </a>
+       </div>
+       <!-- HAMBURGER BUTTON VISIBLE ONLY ON MOBILE -->
+        <btn class="hamburger hamburger--arrowalt lg:hidden text-white" type="button" id="hamburger_toggle">
+          <span class="hamburger-box">
+            <span class="hamburger-inner"></span>
+          </span>
+        </btn>
+    
+     <!-- MENU ITEMS (HIDDEN ON MOBILE, VISIBLE ON DESKTOP) -->
+                <div class="hidden lg:flex items-center gap-10 ml-auto mr-10 font-montserrat-light text-yellow text-base">
+                  <ul class="flex items-center uppercase space-x-6">
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/">Home</a>
+                    </li>
+                    <li class="menu-items transition-colors duration-200">
+                      <a href="/services.html">Services</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/about.html">About</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/pharmacy.html">Pharmacy</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/contact.html">Contact</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/book-appointment" class="inline-block bg-red hover:bg-orange text-white font-semibold px-6 py-3 rounded-full shadow-md transition duration-300">Book Appointment
+                      </a>
+                    </li>
+                  
+                  </ul>
+                </div>
+               </div>
+                
+              <!-- MOBILE MENU (HIDDEN BY DEFAULT) -->
+              <div id="mobile_menu" class="w-full space-y-20 font-semibold font-montserrat-light text-lg z-10 text-black text-center py-6 pl-5 bg-white top-20 hidden">
+              <ul class="space-y-8">
+                  <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/">Home</a>
+                    </li>
+                    <li class="menu-items transition-colors duration-200">
+                      <a href="/services.html">Services</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/about.html">About</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/pharmacy.html">Pharmacy</a>
+                    </li>
+                    <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/contact.html">Contact</a>
+                    </li>
+                     <li class="menu-items hover:text-green transition-colors duration-200">
+                      <a href="/book-appointment" class="inline-block bg-red hover:bg-orange text-white font-semibold px-6 py-3 rounded-full shadow-md transition duration-300">Book Appointment
+                      </a>
+                    </li>
+          </ul>
+    </div>
+    </nav>
+    </section>
+
+<!-- Banner Image -->
+<section class="wordpress-banner-section">
+  <div class="wordpress-banner relative">
+    <picture>
+      <!-- Use the same image and adjust the height at different breakpoints -->
+     <img src="images/about-banner.jpg" class="w-full h-[380px] md:h-[550px] lg:h-[580px] object-cover object-top" alt="Services Banner" loading="eager"/>
+    </picture>
+    <!-- Darker Overlay Background -->
+    <div class="absolute inset-0 bg-black opacity-50"></div> <!-- Darker overlay -->
+    <!-- Text Content -->
+   <div class="absolute inset-0 flex flex-col items-center justify-center text-blue-900 text-center px-4">
+  <h1 class="text-white text-3xl md:text-4xl font-bold leading-10 uppercase">
+    About Antonvale Medical Clinic
+  </h1>
+ <p class="text-white text-lg md:text-2xl mt-4 font-poppins-light">
+    Dedicated to delivering compassionate, reliable, and high-quality healthcare for individuals and families.
+  </p>
+  <a href="#"><button class="pages-btn uppercase font-montserrat-regular mt-6">our services</button></a>
+</div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-900  text-center mb-6">
+        About Antonvale Medical Clinic
+      </h2>
+
+      <p class="text-gray-600 leading-relaxed mb-4">
+        Antonvale Medical Clinic is dedicated to delivering accessible, reliable, and high-quality healthcare services to individuals and families.
+        We combine modern medical practices with compassionate care to ensure every patient receives the attention, dignity, and support they deserve.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- MEDICAL TEAM -->
+<section class="py-24 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+    <h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">
+      Our Medical Professionals
+    </h2>
+    <p class="text-gray-600 max-w-4xl mb-12 text-center mx-auto">
+  Our medical team is made up of experienced professionals committed to delivering accurate diagnosis, effective treatment, and compassionate patient care. Each member plays a vital role in ensuring high-quality healthcare services at Antonvale Medical Clinic.
+</p>
+
+    <!-- FLEX WRAP CONTAINER -->
+    <div class="flex flex-wrap justify-center gap-10">
+
+      <!-- CARD -->
+      <div class="w-full sm:w-[48%] lg:w-[30%] text-center bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="images/medical-doctor.jpg" class="w-28 h-28 mx-auto rounded-full object-cover mb-4">
+        <h3 class="text-lg font-semibold">Dr Anton Machakaire</h3>
+        <p class="text-red text-sm mb-2">Chief Medical Officer (CMO)</p>
+        <p class="text-gray-600 text-sm">
+          MBCHB (UZ); MMed Obstetrician & Gynaecologist
+        </p>
+      </div>
+
+      <!-- CARD -->
+      <div class="w-full sm:w-[48%] lg:w-[30%] text-center bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="images/medical-doctor.jpg" class="w-28 h-28 mx-auto rounded-full object-cover mb-4">
+        <h3 class="text-lg font-semibold">Nyasha Machakaire</h3>
+        <p class="text-red text-sm mb-2">Finance & Investments</p>
+        <p class="text-gray-600 text-sm">
+          BComm Finance (Hons); MSc Finance & Investments; CFA Institute
+        </p>
+      </div>
+
+      <!-- CARD -->
+      <div class="w-full sm:w-[48%] lg:w-[30%] text-center bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="images/medical-doctor.jpg" class="w-28 h-28 mx-auto rounded-full object-cover mb-4">
+        <h3 class="text-lg font-semibold">Joice Machakaire</h3>
+        <p class="text-red text-sm mb-2">Psychology & Nursing</p>
+        <p class="text-gray-600 text-sm">
+          BSc Psychology (Hons); MSc Development Studies; RGN
+        </p>
+      </div>
+
+      <!-- CARD -->
+      <div class="w-full sm:w-[48%] lg:w-[30%] text-center bg-gray-50 p-8 rounded-2xl shadow-md hover:shadow-xl transition">
+        <img src="images/medical-doctor.jpg" class="w-28 h-28 mx-auto rounded-full object-cover mb-4">
+        <h3 class="text-lg font-semibold">Chido Machakaire</h3>
+        <p class="text-red text-sm mb-2">Finance & Accounting</p>
+        <p class="text-gray-600 text-sm">
+          BComm Accounting; PGD Accounting; Deloitte & Touche (UK)
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SENIOR MANAGEMENT -->
+<section class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+    <h2 class="text-3xl text-center font-bold text-gray-900 mb-10">
+      Senior Management
+    </h2>
+
+    <div class="bg-white p-10 rounded-2xl shadow-md space-y-8">
+
+      <!-- CMO -->
+      <div class="flex justify-between flex-col md:flex-row md:items-center border-b pb-4">
+        <p class="font-semibold text-gray-800">Chief Medical Officer (CMO)</p>
+        <p class="text-gray-600">Dr Anton Machakaire</p>
+      </div>
+
+      <!-- Clinic Administrator (UPDATED NAME + QUALIFICATIONS) -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between border-b pb-4">
+        <div>
+          <p class="font-semibold text-gray-800">Clinic Administrator</p>
+          <p class="text-gray-600 mt-1">
+            Diploma in Business Administration (2016); Business Studies – BIC Academy (2008); Marketing – Species (2024)
+          </p>
+        </div>
+        <p class="text-gray-600 md:text-right mt-2 md:mt-0">
+          Fallen Chenai Guruwo
+        </p>
+      </div>
+
+      <!-- Clinic Matron (NEW) -->
+      <div class="flex flex-col md:flex-row md:items-start justify-between">
+        <div>
+          <p class="font-semibold text-gray-800">Clinic Matron</p>
+          <p class="text-gray-600 mt-1">
+            SCN (1990) – Mutare Provincial Hospital; RGN (2002) – Morgenster Mission Hospital
+          </p>
+        </div>
+        <p class="text-gray-600 md:text-right mt-2 md:mt-0">
+          Sister Felicity Gwatidzo
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- MISSION VISSION -->
+<section class="py-24 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+      <!-- IMAGE SIDE -->
+      <div>
+        <img src="images/vision-mission.jpg" 
+             class="rounded-3xl shadow-xl w-full h-[500px] object-cover">
+      </div>
+
+      <!-- CONTENT SIDE -->
+      <div>
+
+        <!-- Heading -->
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Guided by Purpose. Driven by Care.
+        </h2>
+
+        <!-- Intro Copy -->
+        <p class="text-gray-600 leading-relaxed mb-10">
+          At Antonvale Medical Clinic, everything we do is anchored in a clear purpose — to deliver accessible, reliable, and compassionate healthcare that patients can depend on at every stage of life.
+        </p>
+
+        <!-- Vision -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">
+            Our Vision
+          </h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            To become a trusted healthcare institution known for excellence, innovation, and patient-centered care across Zimbabwe and beyond.
+          </p>
+        </div>
+
+        <!-- Mission -->
+        <div class="mb-8">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">
+            Our Mission
+          </h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            To provide high-quality medical services through skilled professionals, modern facilities, and a deep commitment to improving patient wellbeing.
+          </p>
+        </div>
+
+        <!-- Values -->
+        <div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">
+            Our Values
+          </h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Integrity, compassion, professionalism, and excellence in every patient interaction and medical decision we make.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+ <section id="contact" class="py-24 contact-bg">
+  <div class="w-[95%] max-w-7xl mx-auto">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold text-gray-900 uppercase">Contact Us</h2>
+      <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+        Need urgent plumbing help? Get in touch with us anytime — we respond fast.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12">
+
+      <!-- Contact Info -->
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <h3 class="text-2xl font-semibold mb-6">Get In Touch</h3>
+
+        <div class="space-y-6 text-gray-600">
+
+          <div>
+            <p class="font-semibold text-gray-800">Phone</p>
+            <p>+27 000 000 000</p>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800">WhatsApp</p>
+            <p>+27 000 000 000</p>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800">Email</p>
+            <p>info@plumbingcompany.co.za</p>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800">Service Area</p>
+            <p>Your City & Surrounding Areas</p>
+          </div>
+
+        </div>
+
+        <!-- WhatsApp CTA -->
+        <a href="https://wa.me/27000000000"
+           class="mt-8 inline-block bg-green-500 text-white px-6 py-3 rounded-full font-semibold hover:bg-green-600 transition">
+          Chat on WhatsApp
+        </a>
+      </div>
+
+      <!-- Dummy Form -->
+      <div class="bg-white p-8 rounded-2xl shadow-md">
+        <h3 class="text-2xl font-semibold mb-6">Request a Call Back</h3>
+
+        <form class="space-y-5">
+
+          <input type="text" placeholder="Your Name"
+                 class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+          <input type="email" placeholder="Your Email"
+                 class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+          <input type="text" placeholder="Phone Number"
+                 class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500">
+
+          <textarea rows="5" placeholder="Describe your plumbing issue..."
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+
+          <button type="button"
+                  class="w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700 transition">
+            Send Request
+          </button>
+
+        </form>
+
+        <p class="text-xs text-gray-400 mt-4 text-center">
+          *This form is for demo purposes — will be connected to backend/form plugin.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+   <!-- COPYRIGHT FOOTER -->
+<section class="bottom-footer bg-red text-white h-[50px] flex justify-center items-center">
+  <div class="bottom-text text-center font-montserrat-extra-light text-[16px]">
+  &copy; Antovale Medical Clinic | Website Designed By <a href="https://elntech.co.zw" target="_blank" class="hover:underline">ELNTECH</a> 
+  </div>
+</section>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js"
+integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ="
+crossorigin="anonymous">
+</script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

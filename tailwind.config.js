@@ -24,9 +24,9 @@ module.exports = {
       colors: {
         transparent: 'transparent',
         current: 'currentColor',
-        blue: '#2894D1',
+        orange: '#D38C58',
         black: '#000000',
-        yellow: '#EBF840',
+        red: '#b34640',
       },
     },
   },
