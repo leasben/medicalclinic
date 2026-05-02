@@ -12,6 +12,7 @@ export default defineConfig({
         about: resolve(__dirname, 'about.html'), 
         services: resolve(__dirname, 'services.html'), 
         pharmacy: resolve(__dirname, 'pharmacy.html'), 
+        bookAppointment: resolve(__dirname, 'book-appointment.html'), 
         contact: resolve(__dirname, 'contact.html'), 
       },
       output: {
